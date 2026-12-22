@@ -1,7 +1,7 @@
 <p align="center">
-<img src=]https://github.com/ENDOSKELETONED/ENDOSKELETONED/blob/118777645201e1f157fa8232a3f2b09bead31bc7/1797954928187.png/>
+<img src="https://github.com/ENDOSKELETONED/ENDOSKELETONED/blob/118777645201e1f157fa8232a3f2b09bead31bc7/1797954928187.png"/>
 </p>
-<p align="center">
+
  
 
   ‎ ‎ 
