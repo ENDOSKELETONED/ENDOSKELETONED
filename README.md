@@ -9,9 +9,9 @@
 <p align="center">
  hlelo 
 <p align="center">
-i block freely idgaf. pls have common sense when interacting w/ me & i am bery selective so yeah. 
+i block freely idgaf. have common sense when interacting w/ me or just feel free to say anything just no slurs u cannot reclaim.
   <p align="center">
-    i get very pushy and mood swings so IWEC IF NOT CLOSE!! >:/
+    c+h encouraged yay and pls lmk if im covering someone and if theyre uncomfy with it
 <p align="center">
 https://guns.lol/helplessduo
 <p align="center">
