@@ -16,3 +16,6 @@ i block freely idgaf. have common sense when interacting w/ me or just feel free
 <p align="center">
    https://bunzann.straw.page
 
+<p align="center">
+<img src= "https://github.com/ENDOSKELETONED/ENDOSKELETONED/blob/f8eb92d25693ac7421a6bff5cdca7c6a6ae7d50c/christmas-lights.gif"/>
+</p>
